@@ -1,0 +1,14 @@
+{
+  "name": "rgr-tls-handshake",
+  "version": "1.0.0",
+  "description": "RGR: TLS/SSL Handshake simulation with separate CA, Server, and Client entities in Node.js",
+  "main": "src/server/tlsServer.js",
+  "scripts": {
+    "ca": "node src/ca/caServer.js",
+    "server": "node src/server/tlsServer.js",
+    "client": "node src/client/tlsClient.js"
+  },
+  "dependencies": {
+    "node-forge": "^1.3.1"
+  }
+}
